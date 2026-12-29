@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="ms">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kuiz Pantas: Anggar dan Ukur Bearing (G2-U1-I01)</title>
+<link rel="stylesheet" href="assets/css/style.css">
+<link rel="stylesheet" href="assets/css/quiz.css">
+</head>
+<body>
+<div class="app">
+  <header class="topbar noprint">
+    <span class="chip">Unit 1 • Arah Tanpa Ragu</span>
+    <h1>Kuiz Pantas: Anggar dan Ukur Bearing</h1>
+    <span class="code">G2-U1-I01 • Latihan Interaktif</span>
+    <button class="iconbtn" id="btnSound" aria-pressed="true">Bunyi: Hidup</button>
+  </header>
+
+  <main id="scrStart" class="screen">
+    <section class="card intro">
+      <p class="kicker">Latihan interaktif • 10 soalan</p>
+      <h2>Berapa tepat anggaran anda?</h2>
+      <p>Setiap soalan mempunyai dua langkah:</p>
+      <div class="two">
+        <div class="tile"><b>1. Anggar</b><span>Pilih nilai bearing yang paling hampir dalam masa <strong>15 saat</strong>. (1 markah)</span></div>
+        <div class="tile"><b>2. Ukur</b><span>Gunakan jangka sudut untuk mengukur bearing dan taip dalam tiga digit dalam masa <strong>60 saat</strong>. (2 markah jika tepat ±2°, 1 markah jika ±5°)</span></div>
+      </div>
+      <label class="field">Nama murid
+        <input id="stuName" maxlength="40" autocomplete="off" placeholder="Taip nama anda">
+      </label>
+      <label class="field">Kelas
+        <input id="stuClass" maxlength="20" autocomplete="off" placeholder="Contoh: 2 Bestari">
+      </label>
+      <div class="row">
+        <button class="btn" id="btnStart">Mula kuiz</button>
+        <span class="muted" id="best"></span>
+      </div>
+    </section>
+  </main>
+
+  <main id="scrQuiz" class="screen hidden">
+    <div class="qbar">
+      <span class="chip orange" id="qNum">Soalan 1 / 10</span>
+      <span class="phase" id="qPhase">Langkah 1: Anggar</span>
+      <span class="hud-stat">Markah <strong id="qScore">0</strong></span>
+    </div>
+    <div class="timer" aria-hidden="true"><div id="timerBar"></div></div>
+    <div class="quiz">
+      <div class="card stage">
+        <svg id="dia" viewBox="0 0 600 600" role="img" aria-label="Rajah bearing"></svg>
+      </div>
+      <aside class="card panel" id="panel" aria-live="polite"></aside>
+    </div>
+  </main>
+
+  <main id="scrResult" class="screen hidden">
+    <section class="card result">
+      <h2>Keputusan kuiz</h2>
+      <p id="resWho"></p>
+      <div class="score-big" id="resScore"></div>
+      <p id="resBand" class="band"></p>
+      <table class="res" id="resTable">
+        <thead><tr><th>Soalan</th><th>Bearing sebenar</th><th>Anggaran</th><th>Ukuran anda</th><th>Markah</th></tr></thead>
+        <tbody></tbody>
+      </table>
+      <div class="row noprint">
+        <button class="btn" id="btnRetry">Cuba semula (soalan baharu)</button>
+        <button class="btn secondary" id="btnPrint">Cetak keputusan</button>
+      </div>
+      <p class="muted small">Tip: ingat tiga peraturan emas – mula dari garis utara, ukur ikut arah jam, tulis tiga digit.</p>
+    </section>
+  </main>
+  <p class="footer-note noprint">Geografi Tingkatan 2 (DIMENSI) • Unit 1: Arah Tanpa Ragu • 1.1.1 Mengukur bearing sudutan menggunakan jangka sudut pada peta lakar.</p>
+</div>
+<script src="assets/js/protractor.js"></script>
+<script src="assets/js/sfx.js"></script>
+<script src="assets/js/quiz.js"></script>
+</body>
+</html>

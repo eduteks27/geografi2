@@ -1,0 +1,91 @@
+1
+00:00:00,500 --> 00:00:04,028
+Bagaimanakah kita mengukur bearing dengan tepat?
+
+2
+00:00:05,328 --> 00:00:10,792
+Dalam video ini, kita akan mengukur bearing B dari A pada peta lakar, menggunakan jangka sudut.
+
+3
+00:00:11,792 --> 00:00:16,744
+Langkah 1: kenal pasti titik asal dan titik destinasi.
+
+4
+00:00:16,894 --> 00:00:20,438
+Bearing B dari A bermaksud kita mengukur di titik A.
+
+5
+00:00:21,438 --> 00:00:26,470
+Langkah 2: sambungkan titik A ke titik B dengan garis lurus yang halus.
+
+6
+00:00:27,970 --> 00:00:34,042
+Langkah 3: lukis garis utara melalui titik A, selari dengan anak panah utara pada peta.
+
+7
+00:00:35,542 --> 00:00:42,606
+Langkah 4: letakkan pusat jangka sudut tepat pada titik A, dan garis 0° di atas garis utara.
+
+8
+00:00:44,306 --> 00:00:48,490
+Langkah 5: baca sudut mengikut arah jam hingga garis AB.
+
+9
+00:00:48,640 --> 00:00:51,624
+Bacaannya 52°.
+
+10
+00:00:51,774 --> 00:00:56,118
+Tulis dalam tiga digit, iaitu 052°.
+
+11
+00:00:57,618 --> 00:01:02,954
+Bagaimana jika destinasi berada di sebelah barat garis utara?
+
+12
+00:01:03,104 --> 00:01:06,904
+Bearingnya lebih daripada 180°.
+
+13
+00:01:07,904 --> 00:01:15,064
+Dengan jangka sudut 360°, baca terus mengikut arah jam. Bearingnya 300°.
+
+14
+00:01:16,564 --> 00:01:23,596
+Dengan jangka sudut 180°, ukur sudut di sebelah kiri garis utara, iaitu 60°.
+
+15
+00:01:23,746 --> 00:01:31,482
+Kemudian tolak daripada 360°: 360° − 60° = 300°.
+
+16
+00:01:32,982 --> 00:01:35,742
+Elakkan kesilapan lazim berikut.
+
+17
+00:01:35,892 --> 00:01:40,300
+Jangan mengukur dari arah timur. Sentiasa mula dari utara.
+
+18
+00:01:40,450 --> 00:01:43,274
+Jangan mengukur lawan arah jam.
+
+19
+00:01:43,424 --> 00:01:49,144
+Jangan tulis 45°. Tulis 045°.
+
+20
+00:01:49,294 --> 00:01:53,606
+Letakkan pusat jangka sudut di titik asal, bukan di titik B.
+
+21
+00:01:54,606 --> 00:01:58,246
+Tip Dron Geo: pastikan pensel anda tajam.
+
+22
+00:01:58,396 --> 00:02:03,524
+Garis yang tebal boleh menyebabkan bacaan tersasar 2° hingga 3°.
+
+23
+00:02:04,524 --> 00:02:09,236
+Sekarang, cuba ukur sendiri bearing tempat-tempat di peta lakar!

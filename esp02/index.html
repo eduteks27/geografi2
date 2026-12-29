@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="ms">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Misi Harta Karun: Cabaran Bearing Berpasukan (G2-U1-G01)</title>
+<link rel="stylesheet" href="assets/css/style.css">
+<link rel="stylesheet" href="assets/css/game.css">
+</head>
+<body>
+<div class="app">
+  <header class="topbar">
+    <span class="chip">Unit 1 • Arah Tanpa Ragu</span>
+    <h1>Misi Harta Karun: Cabaran Bearing Berpasukan</h1>
+    <span class="code">G2-U1-G01 • Gamifikasi</span>
+    <button class="iconbtn" id="btnSound" aria-pressed="true" aria-label="Bunyi hidup. Tekan untuk senyap.">Bunyi: Hidup</button>
+  </header>
+
+  <!-- START -->
+  <main id="scrStart" class="screen">
+    <section class="hero card">
+      <div class="hero-text">
+        <p class="kicker">Gamifikasi • Kampung Seri Bayu</p>
+        <h2>Harta karun Seri Bayu sedang menanti!</h2>
+        <p>Dron Geo telah menyembunyikan enam keping peta harta karun di sekitar Kampung Seri Bayu. Pasukan anda perlu menggunakan
+          <strong>bearing sudutan</strong> untuk menjejaki setiap kepingan dan membuka peti harta karun.</p>
+        <ol class="levels">
+          <li><strong>Tahap 1 – Pedoman Arah:</strong> tukar arah mata angin kepada nilai bearing.</li>
+          <li><strong>Tahap 2 – Jejak Harta:</strong> ukur bearing enam laluan dengan jangka sudut.</li>
+          <li><strong>Tahap 3 – Navigator Juara:</strong> bearing balik dan cabaran navigasi.</li>
+        </ol>
+        <label class="field">Nama pasukan
+          <input id="teamName" maxlength="24" placeholder="Contoh: Pasukan Helang" autocomplete="off">
+        </label>
+        <div class="row">
+          <button class="btn" id="btnStart">Mulakan misi</button>
+          <button class="btn secondary" id="btnHow">Cara bermain</button>
+          <button class="btn secondary" id="btnBoard">Papan skor</button>
+        </div>
+      </div>
+      <div class="hero-art" aria-hidden="true"><svg viewBox="0 0 300 260" id="heroArt"></svg></div>
+    </section>
+  </main>
+
+  <!-- HOW TO PLAY -->
+  <main id="scrHow" class="screen hidden">
+    <section class="card narrow">
+      <h2>Cara bermain</h2>
+      <ol>
+        <li>Bentuk kumpulan empat orang dan lantik seorang <strong>ketua navigator</strong>. Masukkan nama pasukan.</li>
+        <li><strong>Tahap 1:</strong> seret jarum pedoman ke arah yang diminta, kemudian tekan <em>Sahkan</em>.</li>
+        <li><strong>Tahap 2:</strong> ikut lima langkah mengukur bearing. Seret jangka sudut ke titik asal, putar pemegang oren sehingga garis 0° berada di atas garis utara, baca sudut mengikut arah jam dan taip jawapan dalam <strong>tiga digit</strong>.</li>
+        <li><strong>Tahap 3:</strong> selesaikan cabaran bearing balik dan navigasi.</li>
+        <li>Setiap soalan ada dua cubaan. Jawapan betul pada cubaan pertama memberi markah penuh dan syiling emas.</li>
+        <li>Selesaikan misi dengan pantas untuk bonus masa. Kumpul lencana dan catat skor pasukan dalam papan skor.</li>
+      </ol>
+      <p class="muted">Papan skor disimpan dalam peranti ini sahaja. Tiada sambungan internet diperlukan.</p>
+      <button class="btn" data-go="scrStart">Kembali</button>
+    </section>
+  </main>
+
+  <!-- LEADERBOARD -->
+  <main id="scrBoard" class="screen hidden">
+    <section class="card narrow">
+      <h2>Papan skor</h2>
+      <p class="muted">Sepuluh skor terbaik dalam peranti ini.</p>
+      <table class="board" id="boardTable"><thead><tr><th>#</th><th>Pasukan</th><th>Skor</th><th>Lencana</th><th>Tarikh</th></tr></thead><tbody></tbody></table>
+      <div class="row">
+        <button class="btn" data-go="scrStart">Kembali</button>
+        <button class="btn secondary" id="btnClearBoard">Kosongkan papan skor</button>
+      </div>
+    </section>
+  </main>
+
+  <!-- PLAY -->
+  <main id="scrPlay" class="screen hidden">
+    <div class="hud">
+      <span class="chip orange" id="hudLevel">Tahap 1</span>
+      <span class="hud-title" id="hudTitle"></span>
+      <span class="hud-stat" title="Skor">Skor <strong id="hudScore">0</strong></span>
+      <span class="hud-stat" title="Syiling emas"><span class="coin" aria-hidden="true"></span> <strong id="hudCoins">0</strong><span class="sr-only"> syiling</span></span>
+      <span class="hud-stat" title="Masa">Masa <strong id="hudTime">0:00</strong></span>
+    </div>
+    <div class="progress" aria-hidden="true"><div id="hudBar"></div></div>
+    <div class="play">
+      <div class="stage card" id="stage">
+        <svg id="mapSvg" viewBox="0 0 1000 720" role="img" aria-label="Peta misi Kampung Seri Bayu dengan lokasi A hingga F"></svg>
+        <svg id="dialSvg" class="hidden" viewBox="0 0 600 600" role="img" aria-label="Pedoman. Seret jarum untuk menetapkan bearing."></svg>
+        <button class="iconbtn zoom" id="btnZoom" aria-pressed="false">Besarkan peta</button>
+      </div>
+      <aside class="panel card" id="panel" aria-live="polite"></aside>
+    </div>
+  </main>
+
+  <!-- END -->
+  <main id="scrEnd" class="screen hidden">
+    <section class="card narrow center">
+      <svg viewBox="0 0 300 200" class="chest" id="chestArt" aria-hidden="true"></svg>
+      <h2 id="endTitle">Tahniah!</h2>
+      <p id="endText"></p>
+      <div class="score-big" id="endScore">0</div>
+      <div class="badges" id="endBadges"></div>
+      <div class="row center">
+        <button class="btn" id="btnAgain">Main semula</button>
+        <button class="btn secondary" id="btnEndBoard">Papan skor</button>
+        <button class="btn secondary" id="btnCert">Cetak sijil</button>
+      </div>
+    </section>
+    <section class="cert card narrow hidden" id="cert">
+      <h2>Sijil Navigator Seri Bayu</h2>
+      <p>Dengan ini disahkan bahawa</p>
+      <p class="cert-name" id="certName"></p>
+      <p>telah berjaya menyelesaikan <strong>Misi Harta Karun: Cabaran Bearing Berpasukan</strong></p>
+      <p id="certScore"></p>
+      <p class="muted">Geografi Tingkatan 2 • Unit 1 Arah Tanpa Ragu • G2-U1-G01</p>
+    </section>
+  </main>
+
+  <p class="footer-note noprint">Geografi Tingkatan 2 (DIMENSI) • Unit 1: Arah Tanpa Ragu • 1.1.1 Mengukur bearing sudutan menggunakan jangka sudut pada peta lakar.</p>
+</div>
+<script src="assets/js/protractor.js"></script>
+<script src="assets/js/map.js"></script>
+<script src="assets/js/sfx.js"></script>
+<script src="assets/js/game.js"></script>
+</body>
+</html>

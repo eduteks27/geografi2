@@ -1,0 +1,42 @@
+{
+  "kod_esp": "G2-U1-I01",
+  "jenis_esp": "Latihan Interaktif",
+  "tajuk": "Kuiz pantas: anggar dan ukur bearing",
+  "halaman_buku": 24,
+  "durasi": "10 hingga 15 minit",
+  "kandungan": [
+    "10 soalan rawak (anggar 15 s + ukur 60 s), 30 markah",
+    "Maklum balas segera dengan analisis kesilapan lazim",
+    "Keputusan boleh cetak; skor terbaik disimpan dalam peranti",
+    "Soalan baharu setiap cubaan"
+  ],
+  "kata_kunci": [
+    "kuiz",
+    "anggaran",
+    "jangka sudut",
+    "pentaksiran formatif"
+  ],
+  "subjek": "Geografi",
+  "tingkatan": "Tingkatan 2",
+  "kurikulum": "KP2027",
+  "buku_teks": "Geografi Tingkatan 2 (DIMENSI)",
+  "unit": "Unit 1: Arah Tanpa Ragu",
+  "bidang_pembelajaran": "1.0 Kemahiran Geografi",
+  "tajuk_kurikulum": "1.1 Bearing Sudutan",
+  "standard_pembelajaran": "1.1.1 Mengukur bearing sudutan menggunakan jangka sudut pada peta lakar.",
+  "bahasa": "Bahasa Melayu",
+  "tema_sdg": [
+    "4 Pendidikan Berkualiti",
+    "15 Kehidupan di Darat"
+  ],
+  "penerbit": "XXXXXXXXXX",
+  "versi": "1.0 (sampel PMS)",
+  "tarikh": "2026-12-25",
+  "fail_utama": "index.html",
+  "lakaran_kenit": "thumbnail.jpg",
+  "luar_talian": true,
+  "kebergantungan_luar": "Tiada",
+  "resolusi_minimum": "1024x768 (responsif hingga telefon pintar)",
+  "kod_pakej": "g2-u1-i01",
+  "pengisytiharan_ai": "Suara latar (VO) dalam fail video dan audio AU01 ialah VO panduan sintetik yang dijana dengan model teks-ke-ucapan Meta MMS-TTS (Bahasa Melayu). Model ini berlesen CC BY-NC 4.0 (bukan komersial); oleh itu VO ini hanya untuk sampel PMS dan MESTI diganti dengan VO komersial oleh pengisi suara profesional sebelum pengeluaran (Lampiran D 6.2). Skrip VO, sari kata dan semua grafik dihasilkan khusus untuk buku ini; grafik dilukis secara vektor dengan kod (tiada imej stok atau imej janaan AI). Kesan bunyi dijana dengan Web Audio API. Fon Poppins berlesen SIL OFL 1.1 (assets/fonts/OFL.txt)."
+}

@@ -1,0 +1,103 @@
+1
+00:00:00,500 --> 00:00:06,748
+Pernahkah anda tertanya-tanya bagaimana pelaut dan juruterbang menentukan arah dengan tepat?
+
+2
+00:00:08,048 --> 00:00:12,632
+Di Tingkatan 1, anda telah mengenali lapan arah mata angin:
+
+3
+00:00:12,782 --> 00:00:17,462
+utara, timur laut, timur, tenggara, selatan, barat daya, barat dan barat laut.
+
+4
+00:00:18,462 --> 00:00:22,534
+Namun, arah timur laut meliputi kawasan yang luas.
+
+5
+00:00:22,684 --> 00:00:28,292
+Dua tempat di arah timur laut mungkin berada pada kedudukan yang sangat berbeza.
+
+6
+00:00:29,292 --> 00:00:32,852
+Oleh itu, kita menggunakan bearing sudutan.
+
+7
+00:00:33,002 --> 00:00:39,746
+Bearing sudutan ialah sudut yang diukur dari arah utara, mengikut arah putaran jam, ke arah sesuatu tempat.
+
+8
+00:00:40,746 --> 00:00:45,826
+Nilainya bermula daripada 000° hingga 360°.
+
+9
+00:00:47,726 --> 00:00:51,558
+Setiap arah utama mempunyai nilai bearing yang tetap.
+
+10
+00:00:51,708 --> 00:00:54,596
+Utara: 000°
+
+11
+00:00:54,746 --> 00:00:57,794
+Timur laut: 045°
+
+12
+00:00:57,944 --> 00:01:01,232
+Timur: 090°
+
+13
+00:01:01,382 --> 00:01:04,110
+Tenggara: 135°
+
+14
+00:01:04,260 --> 00:01:07,404
+Selatan: 180°
+
+15
+00:01:07,554 --> 00:01:10,538
+Barat daya: 225°
+
+16
+00:01:10,688 --> 00:01:13,672
+Barat: 270°
+
+17
+00:01:13,822 --> 00:01:16,806
+Barat laut: 315°
+
+18
+00:01:18,106 --> 00:01:20,722
+Ingat tiga peraturan emas.
+
+19
+00:01:20,872 --> 00:01:24,128
+Pertama, mula mengukur dari garis utara.
+
+20
+00:01:24,278 --> 00:01:27,294
+Kedua, ukur mengikut arah putaran jam.
+
+21
+00:01:27,444 --> 00:01:34,588
+Ketiga, tulis dalam tiga digit, contohnya 045°, bukan 45°.
+
+22
+00:01:35,588 --> 00:01:39,772
+Contohnya, bearing B dari A ialah 058°.
+
+23
+00:01:39,922 --> 00:01:44,810
+Kita mengukur di titik A, iaitu titik selepas perkataan “dari”.
+
+24
+00:01:45,810 --> 00:01:52,154
+Arah yang berlawanan, seperti timur dan barat, sentiasa berbeza 180°.
+
+25
+00:01:53,654 --> 00:01:59,998
+Pemandu arah berkata, matahari akan terbit pada bearing 070°.
+
+26
+00:02:00,148 --> 00:02:05,548
+Kini, anda bersedia mengukur bearing dengan jangka sudut. Jom teruskan misi!

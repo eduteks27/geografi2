@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="ms">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bearing dalam Penerbangan dan Pelayaran (G2-U1-V02)</title>
+<link rel="stylesheet" href="assets/css/style.css">
+<link rel="stylesheet" href="assets/css/player.css">
+</head>
+<body>
+<div class="app">
+  <header class="topbar noprint">
+    <span class="chip">Unit 1 • Arah Tanpa Ragu</span>
+    <h1>Bearing dalam Penerbangan dan Pelayaran</h1>
+    <span class="code">G2-U1-V02 • Video Pembelajaran • Buku teks halaman 22</span>
+  </header>
+  <main class="player">
+    <section class="card vwrap noprint">
+      <video id="vid" controls preload="metadata" playsinline poster="assets/images/poster.jpg">
+        <source src="assets/video/g2-u1-v02.mp4" type="video/mp4">
+        Pelayar anda tidak menyokong video HTML5.
+      </video>
+      <div class="vbar">
+        <label class="toggle"><input type="checkbox" id="autoPause"> Jeda automatik di titik henti</label>
+        <span class="muted small">Sari kata Bahasa Melayu dipaparkan dalam video. Transkrip penuh dalam tab Transkrip.</span>
+      </div>
+      <div class="pausebox hidden" id="pauseBox" role="dialog" aria-live="assertive">
+        <b>Titik henti</b><p id="pauseQ"></p><button class="btn" id="btnResume">Sambung tonton</button>
+      </div>
+    </section>
+    <aside class="card side">
+      <div class="tabs noprint" role="tablist"><button role="tab" id="tab-bab" aria-controls="pane-bab" aria-selected="true">Bab</button><button role="tab" id="tab-transkrip" aria-controls="pane-transkrip" aria-selected="false">Transkrip</button><button role="tab" id="tab-guru" aria-controls="pane-guru" aria-selected="false">Panduan guru</button></div>
+      <div class="pane" id="pane-bab" role="tabpanel"><ol class="chapters" id="chapters"></ol></div>
+      
+      <div class="pane hidden" id="pane-transkrip" role="tabpanel"><div class="transcript" id="transcript"></div></div>
+      <div class="pane hidden guru" id="pane-guru" role="tabpanel"><h3>Cadangan aktiviti PdP</h3><p>Ditayangkan secara kelas sebagai pengenalan atau peneguhan konsep; diikuti soal jawab lisan.</p><h3>Soalan sebelum tontonan</h3><ol><li>Bagaimanakah juruterbang tahu arah apabila terbang di atas awan?</li><li>Apakah persamaan antara kapal dan kapal terbang dalam menentukan haluan?</li></ol><h3>Soalan selepas tontonan</h3><ol><li>Apakah maksud landasan 14?</li><li>Kira bearing balik bagi haluan 060°.</li><li>Bagaimanakah dua pasukan SAR menentukan lokasi mangsa?</li></ol><h3>Info tambahan</h3><p>Nombor landasan ialah bearing landasan dibahagi 10 dan dibundarkan. Dua hujung landasan yang sama sentiasa berbeza 18 (iaitu 180°), contohnya 32 dan 14, atau 09 dan 27.</p><h3>Info tambahan</h3><p>Kaedah dua garis bearing dari dua lokasi berbeza dikenali sebagai persilangan (triangulasi). Kaedah ini digunakan oleh pasukan mencari dan menyelamat serta juruukur.</p><h3>Kerjaya Geo</h3><p>Juruukur tanah dan pegawai navigasi menggunakan bearing setiap hari (halaman 23).</p><p class="muted small">Titik henti cadangan ditanda dengan ikon jeda dalam tab Bab. Hidupkan “Jeda automatik” untuk berhenti di setiap titik henti.</p></div>
+      
+    </aside>
+  </main>
+  <p class="footer-note noprint">Geografi Tingkatan 2 (DIMENSI) • Unit 1: Arah Tanpa Ragu • 1.1.1 Mengukur bearing sudutan menggunakan jangka sudut pada peta lakar.</p>
+</div>
+<script src="assets/js/content.js"></script>
+<script src="assets/js/player.js"></script>
+</body>
+</html>

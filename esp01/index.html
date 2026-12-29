@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="ms">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pedoman Arah dan Bearing Sudutan (G2-U1-A01)</title>
+<link rel="stylesheet" href="assets/css/style.css">
+<link rel="stylesheet" href="assets/css/player.css">
+</head>
+<body>
+<div class="app">
+  <header class="topbar noprint">
+    <span class="chip">Unit 1 • Arah Tanpa Ragu</span>
+    <h1>Pedoman Arah dan Bearing Sudutan</h1>
+    <span class="code">G2-U1-A01 • Animasi 2D • Buku teks halaman 15</span>
+  </header>
+  <main class="player">
+    <section class="card vwrap noprint">
+      <video id="vid" controls preload="metadata" playsinline poster="assets/images/poster.jpg">
+        <source src="assets/video/g2-u1-a01.mp4" type="video/mp4">
+        Pelayar anda tidak menyokong video HTML5.
+      </video>
+      <div class="vbar">
+        <label class="toggle"><input type="checkbox" id="autoPause"> Jeda automatik di titik henti</label>
+        <span class="muted small">Sari kata Bahasa Melayu dipaparkan dalam video. Transkrip penuh dalam tab Transkrip.</span>
+      </div>
+      <div class="pausebox hidden" id="pauseBox" role="dialog" aria-live="assertive">
+        <b>Titik henti</b><p id="pauseQ"></p><button class="btn" id="btnResume">Sambung tonton</button>
+      </div>
+    </section>
+    <aside class="card side">
+      <div class="tabs noprint" role="tablist"><button role="tab" id="tab-bab" aria-controls="pane-bab" aria-selected="true">Bab</button><button role="tab" id="tab-istilah" aria-controls="pane-istilah" aria-selected="false">Audio istilah (AU01)</button><button role="tab" id="tab-transkrip" aria-controls="pane-transkrip" aria-selected="false">Transkrip</button><button role="tab" id="tab-guru" aria-controls="pane-guru" aria-selected="false">Panduan guru</button></div>
+      <div class="pane" id="pane-bab" role="tabpanel"><ol class="chapters" id="chapters"></ol></div>
+      <div class="pane hidden" id="pane-istilah" role="tabpanel"><p class="muted small">Dengar sebutan dan maksud istilah penting. Transkrip: assets/audio/transkrip-au01.txt.</p><ul class="gloss" id="gloss"></ul></div>
+      <div class="pane hidden" id="pane-transkrip" role="tabpanel"><div class="transcript" id="transcript"></div></div>
+      <div class="pane hidden guru" id="pane-guru" role="tabpanel"><h3>Cadangan aktiviti PdP</h3><p>Ditayangkan sebelum penerangan guru untuk memvisualkan konsep; murid membuat nota ringkas.</p><h3>Soalan sebelum tontonan</h3><ol><li>Di Tingkatan 1, berapa banyak arah mata angin yang telah anda pelajari?</li><li>Pernahkah anda menggunakan kompas? Untuk tujuan apa?</li></ol><h3>Soalan selepas tontonan</h3><ol><li>Takrifkan bearing sudutan dengan perkataan anda sendiri.</li><li>Nyatakan tiga peraturan emas mengukur bearing.</li><li>Lengkapkan Jadual 1.1 (halaman 15) tanpa melihat buku.</li></ol><h3>Penyendal info</h3><p>Perkataan bearing digunakan sejak zaman pelayaran. Pelaut Melayu pada zaman Kesultanan Melayu Melaka menggunakan bintang dan pedoman untuk menentukan haluan kapal.</p><h3>Aktiviti susulan</h3><p>Aktiviti 1.1: Teka Bearing (halaman 15). Murid berpasangan meneka arah mata angin yang paling hampir bagi nilai bearing rawak.</p><p class="muted small">Titik henti cadangan ditanda dengan ikon jeda dalam tab Bab. Hidupkan “Jeda automatik” untuk berhenti di setiap titik henti.</p></div>
+      
+    </aside>
+  </main>
+  <p class="footer-note noprint">Geografi Tingkatan 2 (DIMENSI) • Unit 1: Arah Tanpa Ragu • 1.1.1 Mengukur bearing sudutan menggunakan jangka sudut pada peta lakar.</p>
+</div>
+<script src="assets/js/content.js"></script>
+<script src="assets/js/player.js"></script>
+</body>
+</html>

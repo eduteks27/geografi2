@@ -1,0 +1,47 @@
+/* Shared styles for Geografi Tingkatan 2 (DIMENSI) Unit 1 ESP packages.
+   Fonts are bundled in assets/fonts (Poppins, SIL OFL 1.1). No external resources. */
+@font-face { font-family: 'Poppins'; src: url('../fonts/poppins-regular.woff2') format('woff2'); font-weight: 400; font-display: swap; }
+@font-face { font-family: 'Poppins'; src: url('../fonts/poppins-medium.woff2') format('woff2'); font-weight: 500; font-display: swap; }
+@font-face { font-family: 'Poppins'; src: url('../fonts/poppins-bold.woff2') format('woff2'); font-weight: 700; font-display: swap; }
+
+:root {
+  --teal: #12908D; --teal-d: #0B6E6B; --teal-l: #D7EFEE; --navy: #1B2541; --grey: #5B6576;
+  --line: #D9DFE7; --bg: #F5F8F7; --orange: #C9601A; --orange-l: #FBE6D3; --red: #C23A26; --green: #2E7D34;
+  --blue: #2872B9; --gold: #E4B323; --purple: #6653A3; --white: #FFFFFF;
+  --radius: 16px; --shadow: 0 6px 20px rgba(11, 30, 45, .10);
+}
+* { box-sizing: border-box; }
+html, body { margin: 0; padding: 0; height: 100%; }
+body { font-family: 'Poppins', 'Segoe UI', Roboto, Arial, sans-serif; color: var(--navy); background: var(--bg);
+  font-size: clamp(14px, 1.45vw, 17px); line-height: 1.45; overflow-x: hidden; -webkit-text-size-adjust: 100%; }
+button, input, select { font-family: inherit; font-size: inherit; color: inherit; }
+button { cursor: pointer; }
+:focus-visible { outline: 3px solid var(--orange); outline-offset: 2px; }
+
+.app { width: 100%; max-width: 1400px; margin: 0 auto; min-height: 100%; display: flex; flex-direction: column; }
+.topbar { display: flex; align-items: center; gap: 12px; padding: 10px 16px; flex-wrap: wrap; }
+.chip { background: var(--teal); color: #fff; border-radius: 999px; padding: 5px 14px; font-weight: 700; font-size: .82em; white-space: nowrap; }
+.chip.orange { background: var(--orange); }
+.topbar h1 { font-size: 1.15em; margin: 0; flex: 1 1 260px; line-height: 1.25; }
+.code { color: var(--grey); font-weight: 700; font-size: .8em; }
+.iconbtn { border: 2px solid var(--line); background: #fff; border-radius: 12px; padding: 6px 12px; font-weight: 700; min-height: 40px; }
+.iconbtn[aria-pressed="true"] { background: var(--teal-l); border-color: var(--teal); }
+
+.btn { border: 0; border-radius: 12px; padding: 10px 20px; font-weight: 700; background: var(--teal); color: #fff; min-height: 44px; box-shadow: var(--shadow); }
+.btn:hover { background: var(--teal-d); }
+.btn.secondary { background: #fff; color: var(--teal-d); border: 2px solid var(--teal); box-shadow: none; }
+.btn.orange { background: var(--orange); }
+.btn:disabled { background: #AAB3BF; cursor: not-allowed; box-shadow: none; }
+
+.card { background: #fff; border-radius: var(--radius); box-shadow: var(--shadow); padding: 16px 18px; }
+.muted { color: var(--grey); }
+.hidden { display: none !important; }
+.sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+
+.feedback { border-radius: 12px; padding: 10px 14px; font-weight: 500; margin-top: 10px; }
+.feedback.ok { background: #E3F4E4; color: var(--green); }
+.feedback.no { background: #FBE3DF; color: var(--red); }
+.feedback.info { background: var(--teal-l); color: var(--teal-d); }
+
+.footer-note { text-align: center; font-size: .75em; color: var(--grey); padding: 8px 12px 14px; }
+@media print { .noprint { display: none !important; } body { background: #fff; } }

@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="ms">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Cara Mengukur Bearing dengan Jangka Sudut (G2-U1-V01)</title>
+<link rel="stylesheet" href="assets/css/style.css">
+<link rel="stylesheet" href="assets/css/player.css">
+</head>
+<body>
+<div class="app">
+  <header class="topbar noprint">
+    <span class="chip">Unit 1 • Arah Tanpa Ragu</span>
+    <h1>Cara Mengukur Bearing dengan Jangka Sudut</h1>
+    <span class="code">G2-U1-V01 • Video Pembelajaran • Buku teks halaman 17</span>
+  </header>
+  <main class="player">
+    <section class="card vwrap noprint">
+      <video id="vid" controls preload="metadata" playsinline poster="assets/images/poster.jpg">
+        <source src="assets/video/g2-u1-v01.mp4" type="video/mp4">
+        Pelayar anda tidak menyokong video HTML5.
+      </video>
+      <div class="vbar">
+        <label class="toggle"><input type="checkbox" id="autoPause"> Jeda automatik di titik henti</label>
+        <span class="muted small">Sari kata Bahasa Melayu dipaparkan dalam video. Transkrip penuh dalam tab Transkrip.</span>
+      </div>
+      <div class="pausebox hidden" id="pauseBox" role="dialog" aria-live="assertive">
+        <b>Titik henti</b><p id="pauseQ"></p><button class="btn" id="btnResume">Sambung tonton</button>
+      </div>
+    </section>
+    <aside class="card side">
+      <div class="tabs noprint" role="tablist"><button role="tab" id="tab-bab" aria-controls="pane-bab" aria-selected="true">Bab</button><button role="tab" id="tab-transkrip" aria-controls="pane-transkrip" aria-selected="false">Transkrip</button><button role="tab" id="tab-guru" aria-controls="pane-guru" aria-selected="false">Panduan guru</button><button role="tab" id="tab-lembaran" aria-controls="pane-lembaran" aria-selected="false">Lembaran latihan</button></div>
+      <div class="pane" id="pane-bab" role="tabpanel"><ol class="chapters" id="chapters"></ol></div>
+      
+      <div class="pane hidden" id="pane-transkrip" role="tabpanel"><div class="transcript" id="transcript"></div></div>
+      <div class="pane hidden guru" id="pane-guru" role="tabpanel"><h3>Cadangan aktiviti PdP</h3><p>Ditayangkan secara kelas sebagai pengenalan atau peneguhan konsep; diikuti soal jawab lisan.</p><h3>Soalan sebelum tontonan</h3><ol><li>Alat apakah yang paling mudah digunakan untuk mengukur bearing pada peta lakar?</li><li>Apakah maksud “bearing B dari A”? Di titik manakah kita mengukur?</li></ol><h3>Soalan selepas tontonan</h3><ol><li>Senaraikan lima langkah mengukur bearing sudutan.</li><li>Bagaimanakah mengukur bearing lebih daripada 180° dengan jangka sudut 180°?</li><li>Kenal pasti dua kesilapan lazim dan cara mengelakkannya.</li></ol><h3>Bahan tambahan dalam pakej</h3><p>Lembaran latihan boleh cetak: empat rajah untuk diukur dengan jangka sudut, bersama skema jawapan untuk guru. Buka tab “Lembaran latihan”.</p><h3>Aktiviti susulan</h3><p>Gunakan Rajah 1.5, Peta lakar Kampung Seri Bayu (halaman 19), untuk mengukur bearing masjid dan kuil dari sekolah.</p><p class="muted small">Titik henti cadangan ditanda dengan ikon jeda dalam tab Bab. Hidupkan “Jeda automatik” untuk berhenti di setiap titik henti.</p></div>
+      <div class="pane hidden" id="pane-lembaran" role="tabpanel"><p>Cetak lembaran ini dan minta murid mengukur bearing setiap titik dari O dengan jangka sudut.</p><div class="row"><button class="btn" id="btnPrintWs">Cetak lembaran</button><label class="toggle"><input type="checkbox" id="showKey"> Papar skema jawapan (guru)</label></div><div class="ws" id="ws"></div></div>
+    </aside>
+  </main>
+  <p class="footer-note noprint">Geografi Tingkatan 2 (DIMENSI) • Unit 1: Arah Tanpa Ragu • 1.1.1 Mengukur bearing sudutan menggunakan jangka sudut pada peta lakar.</p>
+</div>
+<script src="assets/js/content.js"></script>
+<script src="assets/js/player.js"></script>
+</body>
+</html>
